@@ -1,0 +1,222 @@
+/* RESET BÁSICO */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* COR DE FUNDO DO SITE */
+
+body{
+
+background-color:#183ea8;
+color:white;
+font-family:Arial, Helvetica, sans-serif;
+line-height:1.6;
+
+}
+
+/* HEADER */
+
+header{
+
+background-color:#102a54;
+padding:30px;
+text-align:center;
+border-bottom:4px solid #1e90ff;
+
+}
+
+header h1{
+
+font-size:40px;
+color:#ffffff;
+margin-bottom:10px;
+
+}
+
+header p{
+
+font-size:18px;
+color:#dbe9ff;
+
+}
+
+/* NAVBAR */
+
+nav{
+
+margin-top:20px;
+
+}
+
+nav a{
+
+color:white;
+text-decoration:none;
+font-size:18px;
+margin:0 15px;
+padding:8px 15px;
+border-radius:5px;
+transition:0.3s;
+
+}
+
+nav a:hover{
+
+background-color:#1e90ff;
+color:white;
+
+}
+
+/* MAIN */
+
+main{
+
+max-width:1000px;
+margin:auto;
+padding:30px;
+
+}
+
+/* SEÇÕES */
+
+section{
+
+background-color:#142f5c;
+margin-bottom:30px;
+padding:25px;
+border-radius:8px;
+border-left:6px solid #1e90ff;
+
+}
+
+/* TITULOS */
+
+h2{
+
+color:#4da3ff;
+margin-bottom:15px;
+font-size:26px;
+
+}
+
+h3{
+
+color:#8ec5ff;
+margin-top:20px;
+margin-bottom:10px;
+
+}
+
+/* LISTAS */
+
+ul{
+
+margin-left:25px;
+margin-top:10px;
+
+}
+
+ol{
+
+margin-left:25px;
+margin-top:10px;
+
+}
+
+li{
+
+margin-bottom:8px;
+
+}
+
+/* TABELAS */
+
+table{
+
+width:100%;
+border-collapse:collapse;
+margin-top:15px;
+
+}
+
+th{
+
+background-color:#1e90ff;
+padding:12px;
+text-align:left;
+
+}
+
+td{
+
+padding:12px;
+background-color:#0f254a;
+
+}
+
+table, th, td{
+
+border:1px solid #4da3ff;
+
+}
+
+/* GALERIA */
+
+figure{
+
+text-align:center;
+margin-top:20px;
+
+}
+
+figure img{
+
+border-radius:8px;
+border:3px solid #1e90ff;
+transition:0.3s;
+}
+
+figure img:hover{
+
+transform:scale(1.05);
+
+}
+
+figcaption{
+
+margin-top:10px;
+color:#bcdcff;
+
+}
+
+/* FOOTER */
+
+footer{
+
+background-color:#102a54;
+text-align:center;
+padding:20px;
+margin-top:30px;
+border-top:4px solid #1e90ff;
+
+}
+
+footer p{
+
+color:#cfe6ff;
+
+}
+
+/* LINHAS */
+
+hr{
+
+border:none;
+height:2px;
+background-color:#1e90ff;
+margin:20px 0;
+
+}
